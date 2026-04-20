@@ -1,0 +1,83 @@
+body {
+  background-color: #ffffff;
+}
+
+.navbar {
+  background-color: #343a40;
+  padding: 10px 20px;
+}
+
+.navbar-brand {
+  color: #fff;
+  font-weight: 600;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.main-container {
+  padding: 30px 20px;
+}
+
+.table thead th {
+  background-color: #343a40;
+  color: #ffffff;
+  border-color: #454d55;
+}
+
+.table tbody td {
+  vertical-align: middle;
+}
+
+.table tbody tr {
+  cursor: pointer;
+}
+
+.table tbody tr.table-active {
+  background-color: #e8f4f8;
+}
+
+.serie-link {
+  color: #343a40 !important;
+  text-decoration: none;
+}
+
+.serie-link:hover {
+  text-decoration: underline;
+}
+
+.average-seasons {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.serie-card .card {
+  border: 1px solid #dee2e6;
+  border-radius: 4px;
+}
+
+.serie-card .card-img-top {
+  object-fit: cover;
+  height: 200px;
+  border-radius: 4px 4px 0 0;
+}
+
+.serie-card .card-title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #222;
+}
+
+.serie-card .card-text {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.serie-card a {
+  font-size: 0.85rem;
+  color: #343a40;
+  word-break: break-all;
+}

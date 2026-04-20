@@ -1,0 +1,51 @@
+<nav class="navbar">
+  <span class="navbar-brand">
+    TV Series
+  </span>
+</nav>
+
+<div class="main-container">
+  <div class="row">
+
+    <div class="col-md-7">
+      <table class="table table-bordered table-hover">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Name</th>
+            <th>Channel</th>
+            <th>Seasons</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr *ngFor="let serie of series"
+              (click)="seleccionarSerie(serie)"
+              [class.table-active]="selectedSerie?.id === serie.id">
+            <td>{{ serie.id }}</td>
+            <td>{{ serie.name }}</td>
+            <td>{{ serie.channel }}</td>
+            <td>{{ serie.seasons }}</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <p class="average-seasons">Seasons average: {{ promedioTemporadas }}</p>
+    </div>
+
+    <div class="col-md-5 serie-card">
+      <div class="card" *ngIf="selectedSerie">
+        <img [src]="selectedSerie.poster"
+             [alt]="selectedSerie.name"
+             class="card-img-top" />
+        <div class="card-body">
+          <h5 class="card-title">{{ selectedSerie.name }}</h5>
+          <p class="card-text">{{ selectedSerie.description }}</p>
+          <a [href]="selectedSerie.webpage" target="_blank">
+            {{ selectedSerie.webpage }}
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
